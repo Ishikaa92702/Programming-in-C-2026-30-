@@ -1,0 +1,23 @@
+#include<stdio.h>
+
+void area_peri(float, float*, float*);
+
+int main() {
+float r, area, circumference;
+
+    scanf("%f", &r);
+
+    area_peri(r, &area, &circumference);
+
+    printf("%.2f\n", area);
+    printf("%.2f\n", circumference);	
+	
+	
+}
+
+void area_peri( float r, float *area, float *circumference       ) {
+	*area = 3.14 * r * r;
+    *circumference = 2 * 3.14 * r;
+	
+	
+}
